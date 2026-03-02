@@ -1,0 +1,50 @@
+<div class="navbar">
+  <div class="logo">🐉 Black Dragons</div>
+  <div class="menu">
+    <a href="#" onclick="mostrarSecao('inicio')">Início</a>
+    <a href="#" onclick="mostrarSecao('regras')">Regras</a>
+    <a href="#" onclick="mostrarSecao('hierarquia')">Hierarquia</a>
+    <a href="#" onclick="mostrarSecao('formulario')">Formulário</a>
+  </div>
+</div>
+
+<header class="hero secao" id="inicio">
+  <h1> Black Dragons</h1>
+  <p class="historia">
+    "No início, não havia dinheiro ou territórios, apenas o asfalto frio e uma visão.
+    A Black Dragons não chegou à cidade como uma fac comum, mas como uma irmandade
+    que já carregava o peso da glória."
+</header>
+
+<section class="about secao" id="regras" style="display:none;">
+  <h2>📜 Regras</h2>
+  <p>1. Respeitar todos os membros.</p>
+  <p>2. Lealdade acima de tudo.</p>
+  <p>3. Proibido trair a organização.</p>
+  <p>4. Sempre ajudar em guerras e operações.</p>
+</section>
+
+<section class="about secao" id="hierarquia" style="display:none;">
+  <h2>👑 Hierarquia</h2>
+  <p>🔴 Líder</p>
+  <p>🟣 Sub-Líder</p>
+  <p>🔵 Gerente</p>
+  <p>🟢 Membro</p>
+  <p>⚫ Recruta</p>
+</section>
+
+<section class="about secao" id="formulario" style="display:none;">
+  <h2>📝 Formulário de Recrutamento</h2>
+
+  <input type="text" id="nome" placeholder="Nome no RP"><br><br>
+  <input type="text" id="discord" placeholder="Discord (ex: usuario#1234)"><br><br>
+  <input type="number" id="idade" placeholder="Idade"><br><br>
+  <input type="text" id="idrp" placeholder="ID"><br><br>
+  <textarea id="motivo" placeholder="Por que entrar na fac?" rows="4"></textarea><br><br>
+
+  <button onclick="enviar()">Enviar Inscrição</button>
+</section>
+
+<footer>
+  © 2026 Black Dragons | GTA Fan Website
+</footer>
